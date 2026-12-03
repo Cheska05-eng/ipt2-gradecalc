@@ -13,7 +13,7 @@ Team description: Our team aims to create a simple and reliable Python Grade Cal
 | Role      |         Name           | GitHub username |
 |-----------|------------------------|-----------------|
 | Partner A |Francheska Beatriz      | Cheska05-eng    |
-| Partner B |Simulated Partner       | Not applicable  |
+| Partner B |Jheralden Mulaan        | Not applicable  |
 
 ## How to run the tests
 
