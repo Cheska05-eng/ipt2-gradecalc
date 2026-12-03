@@ -5,7 +5,7 @@ from grades import compute_final_grade, remark
 @pytest.mark.parametrize(
     "prelim, midterm, finals, expected",
     [
-        (80, 85, 90, 50.0),
+        (80, 85, 90, 85.5),
         (70, 75, 80, 75.5),
         (90, 80, 70, 79.0),
     ],
