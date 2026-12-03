@@ -8,12 +8,12 @@ It computes a final grade (30% prelim, 30% midterm, 40% finals) and a PASSED/FAI
 
 ## Team
 
-Team description: (one sentence about your team – BOTH partners edit THIS line in Activity 1)
+Team description: Our team aims to create a simple and reliable Python Grade Calculator for the IPT2 project.
 
-| Role      | Name | GitHub username |
-|-----------|------|-----------------|
-| Partner A |      |                 |
-| Partner B |      |                 |
+| Role      |        Name            | GitHub username |
+|-----------|------------------------|-----------------|
+| Partner A | Francheska Beatriz     | Cheska05-eng    |
+| Partner B |   Simulated Partner    | Not applicable  |
 
 ## How to run the tests
 
